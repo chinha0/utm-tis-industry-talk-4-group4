@@ -25,20 +25,7 @@ I'm interested in artificial intelligence, computer networking, cybersecurity, s
 | Course | Technology and Information System (TIS) |
 | Course Code | SECP1513 |
 | Group | Group 4 (Milo) |
-| Submission | Group work by five students; submitted individually through UTM E-learning |
-| My Role in This Repository | Individual learning record and reflection |
-
-## 🎤 Webinar Overview
-
-| Information | Details |
-|---|---|
-| Event | TIS Webinar – Industry Talk 4.0 |
-| Topic | *Future Career for CS/IT Graduates* |
-| Speaker | Ts. Nor Faiz bin Muhammad Noor |
-| Company | Bintara Solutions Sdn. Bhd. |
-| Date | 9 December 2026 (Wednesday) |
-| Time | 2:30 PM – 4:30 PM |
-| Platform | Cisco Webex |
+| My Role in This Repository | Individual learning record and reflection on the technologies and issues discussed in the talk |
 
 ## 🧩 Summary of the Talk
 
@@ -107,34 +94,12 @@ This talk reminded me to treat AI as a learning partner rather than depend on it
 
 The newsletter PDF and preview images have not been uploaded yet. Add the actual assignment files at the paths below when they are available; no placeholder documents or images are included.
 
-- [Download the Assignment 4 newsletter PDF](docs/Assignment_4_Newsletter_Koh_Chin_Hao.pdf) *(upload the PDF to this path to enable the download).*
-- Newsletter page 1 preview: `assets/newsletter-page-1.png` *(not uploaded).*
-- Newsletter page 2 preview: `assets/newsletter-page-2.png` *(not uploaded).*
-- Webinar poster: `assets/industry-talk-4-poster.webp` *(not uploaded).*
-
-## 📂 Repository Contents
-
-```text
-utm-tis-industry-talk-4-group4/
-├── README.md
-├── docs/
-│   └── Assignment_4_Newsletter_Koh_Chin_Hao.pdf   (add the actual PDF)
-├── assets/
-│   ├── industry-talk-4-poster.webp                (add the actual poster)
-│   ├── newsletter-page-1.png                      (optional preview)
-│   ├── newsletter-page-2.png                      (optional preview)
-│   └── images/                                    (optional supporting images)
-└── LICENSE
-```
-
-The `docs/` and `assets/` folders are included in the repository. Add only the real newsletter, poster, and preview files; see the upload instructions below.
-
-### Adding the Newsletter and Poster
-
-1. Open this repository on GitHub and select **Add file → Upload files**.
-2. Upload the newsletter PDF into `docs/` and name it `Assignment_4_Newsletter_Koh_Chin_Hao.pdf`.
-3. Upload the event poster into `assets/` and name it `industry-talk-4-poster.webp`. Add the two newsletter page previews to `assets/` using the filenames above, if available.
-4. Select **Commit changes**. The PDF link above will then point to the uploaded file.
+- Newsletter page 1 preview: `<img width="391" height="553" alt="Screenshot 2026-12-20 180234" src="https://github.com/user-attachments/assets/52310e09-bdaa-4290-867e-f5592516304f" />
+` *(not uploaded).*
+- Newsletter page 2 preview: `<img width="391" height="554" alt="Screenshot 2026-12-20 180242" src="https://github.com/user-attachments/assets/b950c678-da98-4301-b5d3-babfff141c5d" />
+` *(not uploaded).*
+- Webinar poster: `<img width="294" height="434" alt="image" src="https://github.com/user-attachments/assets/45e33786-4b6d-454a-83e9-db68f9e557e5" />
+` *(not uploaded).*
 
 ## 🙏 Acknowledgement
 
