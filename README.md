@@ -94,12 +94,12 @@ This talk reminded me to treat AI as a learning partner rather than depend on it
 
 The newsletter PDF and preview images have not been uploaded yet. Add the actual assignment files at the paths below when they are available; no placeholder documents or images are included.
 
-- Newsletter page 1 preview: `<img width="391" height="553" alt="Screenshot 2026-12-20 180234" src="https://github.com/user-attachments/assets/52310e09-bdaa-4290-867e-f5592516304f" />
-` *(not uploaded).*
-- Newsletter page 2 preview: `<img width="391" height="554" alt="Screenshot 2026-12-20 180242" src="https://github.com/user-attachments/assets/b950c678-da98-4301-b5d3-babfff141c5d" />
-` *(not uploaded).*
-- Webinar poster: `<img width="294" height="434" alt="image" src="https://github.com/user-attachments/assets/45e33786-4b6d-454a-83e9-db68f9e557e5" />
-` *(not uploaded).*
+- Newsletter page 1 preview: <img width="391" height="553" alt="Screenshot 2026-12-20 180234" src="https://github.com/user-attachments/assets/1f68e0ae-54d5-4a76-a0a4-28614b350e16" />
+
+- Newsletter page 2 preview: <img width="391" height="554" alt="Screenshot 2026-12-20 180242" src="https://github.com/user-attachments/assets/d01cc899-e634-495c-8b56-734a7cc040ad" />
+
+- Webinar poster: ![Uploading Screenshot 2026-12-20 181757.png…]()
+
 
 ## 🙏 Acknowledgement
 
