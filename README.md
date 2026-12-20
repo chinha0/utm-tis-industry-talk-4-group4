@@ -1,9 +1,8 @@
 # 🎓 Assignment 4 – Newsletter on Industry Talk 4.0
 
-<p align="center">
-  <img src="https://img.shields.io/badge/UTM-Universiti%20Teknologi%20Malaysia-800000?style=for-the-badge" alt="Universiti Teknologi Malaysia" />
-  <img src="https://img.shields.io/badge/SECP1513-Technology%20%26%20Information%20System-D4AF37?style=for-the-badge" alt="SECP1513 Technology and Information System" />
-  <img src="https://img.shields.io/badge/Group-4%20(Milo)-800000?style=for-the-badge" alt="Group 4 Milo" />
+[![Course](https://img.shields.io/badge/SECP1513-Technology%20%26%20Information%20System%20(TIS)-blue?style=flat-square)](#)
+[![Institution](https://img.shields.io/badge/Institution-Universiti%20Teknologi%20Malaysia%20(UTM)-800000?style=flat-square)](#)
+[![Group](https://img.shields.io/badge/Team-Group%204%20(Milo)-orange?style=flat-square)](#)>
 </p>
 
 <p align="center">
