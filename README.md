@@ -98,7 +98,8 @@ The newsletter PDF and preview images have not been uploaded yet. Add the actual
 
 - Newsletter page 2 preview: <img width="391" height="554" alt="Screenshot 2026-12-20 180242" src="https://github.com/user-attachments/assets/d01cc899-e634-495c-8b56-734a7cc040ad" />
 
-- Webinar poster: ![Uploading Screenshot 2026-12-20 181757.png…]()
+- Webinar poster: <img width="294" height="434" alt="Screenshot 2026-12-20 181757" src="https://github.com/user-attachments/assets/86de7045-6829-499a-a424-afcd628f9a27" />
+
 
 
 ## 🙏 Acknowledgement
